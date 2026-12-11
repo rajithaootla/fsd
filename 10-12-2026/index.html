@@ -11,6 +11,9 @@
         nav{
             display: flex;
             justify-content: space-between;
+            background-color: white;
+            position: sticky;
+            top: 0px;
         }
         .cup-logo{
             height: 90px;
@@ -92,15 +95,17 @@
             justify-content: end;
         }
         .coffe-about{
-            height: 250px;
+            height: 230px;
             width: 250px;
            
            border-radius: 5px;
-           
+           margin-top: -15px;
            
            
             
         }
+        
+        
         .about-content{
             font-size: 25px;
             width: 1200px;
@@ -121,7 +126,7 @@
         }
         #gallary-main{
             text-align: center;
-            background-color:#D7CCC8;
+            background-color:#EFEBE9;
             border-radius: 10px;
         }
         #gallary-main>h1{
@@ -130,7 +135,8 @@
             font-size: 30px;
         }
         #gallary-main>p{
-            font-size: 20px;
+            margin-top: -10px;
+            font-size: 23px;
         }
         .gallary{
             display: grid;
@@ -152,7 +158,9 @@
         transform: scale(1.1);
         }
         .map{
-            width: 40%;
+            width: 50%;
+           
+           
             
         }
        
@@ -182,7 +190,10 @@
         background-color: white;
         padding: 20px;
         border-radius: 10px;
-        text-align: left;
+        background-color: #EFEBE9;
+        margin-top: -8px;
+        width: 600px;
+        height: 520px;
     }
     input{
         padding: 10px;
@@ -205,16 +216,19 @@
         border: none;
         background-color: #3e2723;
         color: white;
+        margin-left: 120px;
         
 
     }
     .vsms{
         display: flex;
         justify-content: space-around;
+       
     }
     .vision{
         border: 1px solid #3e2723;
         width: 600px;
+        margin-top: 40px;
         font-size: 20px;
         border-radius: 10px;
         padding: 10px;
@@ -225,14 +239,27 @@
 
     .mission{
         border: 1px solid #3e2723;
-        width: 550px;
-        margin-top: 10px;
+        width: 600px;
+        margin-top: 40px;
         font-size: 20px;
         border-radius: 10px;
         padding: 10px;
         text-align: justify;
     }
-        
+    .feedback{
+        margin-left: 100px;
+
+    }
+    .feedback-head{
+        margin-left: 200px;
+    }
+    .cont{
+        margin-left:100px;
+    }
+    .cont>h3{
+        margin-left: 110px;
+        margin-top: -5px;
+    }
         
         
         
@@ -273,6 +300,7 @@
     <img src="bean.png" class="land-photo">
     </div>
     <div id="about-main">
+    
     <div class="about-content">
         <h1 class="h1-about">'Where Every Cup Tells a Story'</h1>
         <p>At Bean & Brew, we believe every cup of coffee tells a story. Our café is a cozy space where quality coffee, delicious treats, and warm conversations come together. We carefully select fresh coffee beans and prepare every cup with passion and love. Whether you're starting your morning, catching up with friends, or taking a relaxing break, Bean & Brew is the perfect place to enjoy life's little moments.</p>
@@ -290,6 +318,7 @@
         <p>Our mission is to serve freshly brewed, high-quality coffee using carefully selected beans and fresh ingredients. We strive to provide friendly service, a cozy atmosphere, and delicious experiences that bring happiness to every customer.</p>
     </div>
     </div>
+    
     </div>
     <h1 class="bs" >Our Best Sellers</h1>
     <section id="best-sellers">
@@ -354,7 +383,7 @@
     </section>
     <section id="gallary-main">
         <h1>Our Coffee Gallery</h1>
-                <p>Every picture tells a coffee story</p>
+                <p>Every picture tells a coffee story!!</p>
         <div class="gallary">
             <div class="gallary-items">
                 <img src="g1main.png">
@@ -398,14 +427,17 @@
             <p>Find Us Here</p>
             </div>
             <div class="contact-details">
-                <h3>Get In Touch</h3>
-                <p>Address: Hyderabad, Telangana</p>
-                <p> Phone: +91 98765 43210</p>
-                <p>Email: hello@beanandbrew.com</p>
+                <div class="cont">
+                <h3 >Get In Touch</h3>
+                <p><i class="fa-solid fa-map-pin"></i>&nbsp;&nbsp;&nbsp;Address: Hyderabad, Telangana, India</p>
+                <p> <i class="fa-solid fa-phone"></i>&nbsp;&nbsp;&nbsp;Phone: +91 98765 43210</p>
+                <p><i class="fa-regular fa-envelope"></i>&nbsp;&nbsp;&nbsp;Email: hello@beanandbrew.com</p>
 
-                <p> Opening Hours: 8 AM - 10 PM</p>
+                <p><i class="fa-regular fa-clock"></i>&nbsp;&nbsp;&nbsp; Opening Hours: 8 AM - 10 PM</p>
+                </div>
                 <h3 class="feedback-head">Customer Feedback</h3>
-                <form>
+                
+                <form class="feedback">
                     <input type="text" placeholder="Your name" required><br>
                     <input type="email" placeholder="Your email" required><br>
                     <input type="number" placeholder="Your phone number" required><br>
@@ -415,6 +447,7 @@
                     <button type="submit" class="btn">Submit Feedback</button>
 
                 </form>
+                
 
             </div>
 
