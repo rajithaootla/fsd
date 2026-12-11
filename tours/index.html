@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       
+        
+    @media only screen and (min-width:900px){
+            
+        body{
+    
+        font-family: Arial;
+        }
+        
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: white;
+            padding: 30px;
+        }
+        .navlinks a{
+            text-decoration: none;
+            margin-left: 20px;
+            color: black;
+            font-size: 20px;
+           
+        }
+        h2{
+            color: #159A83;
+            text-align: center;
+        }
+
+        .container{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            
+        }
+        .card{
+            width: 300px;
+            border: 1px solid lightgray;
+            padding: 10px;
+
+        }
+        .card-head>img{
+            width: 300px;
+            height: 200px;
+
+        }
+        
+        .card-content{
+            text-align: justify;
+        }
+        .card-head>button{
+            color: white;
+            background-color: #159A83;
+            border-radius: 10px;
+            border: none;
+            
+        }
+        .btn{
+            color: white;
+            background-color: #159A83;
+            border: none;
+            padding: 12px;
+            border-radius: 10px;
+            margin-left: 90px;
+        }
+    }
+    @media only screen and (max-width:900px){
+            
+        body{
+    
+        font-family: Arial;
+        }
+        
+        nav{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            background-color: white;
+            padding: 20px;
+        }
+        .navlinks a{
+            text-decoration: none;
+            margin-top: 10px;
+            color: black;
+            font-size: 15px;
+            display: block;
+           
+        }
+        h2{
+            color: #159A83;
+            text-align: center;
+        }
+        .container{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            
+        }
+        .card{
+            margin-top: 20px;
+            width: 325px;
+            border: 1px solid lightgray;
+            padding: 10px;
+
+        }
+        .card-head>img{
+            width: 325px;
+            height: 200px;
+
+        }
+        
+        .card-content{
+            text-align: justify;
+        }
+        .card-head>button{
+            color: white;
+            background-color: #159A83;
+            border-radius: 10px;
+            border: none;
+            
+        }
+        .btn{
+            color: white;
+            background-color: #159A83;
+            border: none;
+            padding: 12px;
+            border-radius: 10px;
+            margin-left: 90px;
+        }
+
+    }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <h2>WanderWay</h2>
+        </div>
+        <div class="navlinks">
+            <a href="index.html">Home</a>
+            <a href="tours.html">Tours</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        
+    </nav>
+    <div class="container">
+        <div class="card">
+            <div class="card-head">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.uT7Wl0kVemIz-HmT58PSqwHaEK?r=0&pid=Api&h=220&P=0">
+                <h2>Kerala</h2>
+
+            </div>
+            <div class="card-content">
+                <p>Kerala is a beautiful state in South India, famous for its green landscapes, peaceful backwaters, beaches, and hill stations. It is one of the most popular tourist destinations in India. Visitors can enjoy houseboat rides, explore tea plantations, experience traditional Kerala culture, and taste delicious local food.</p>
+                <dl>
+                    <dt>Price</dt>
+                    <dd>9999</dd>
+                    <dt>Date</dt>
+                    <dd>10th December 2026</dd>
+                    <dt>Duration</dt>
+                    <dd>3 Days</dd>
+                </dl>
+                <button class="btn">Book Now</button>
+                
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-head">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.QECLZ6Nu8O_-SYHNu8fHjgHaE8?r=0&pid=Api&h=220&P=0">
+                <h2>Kashmir</h2>
+
+            </div>
+            <div class="card-content">
+                <p>Kashmir is one of the most beautiful tourist destinations in India, known for its snow-covered mountains, stunning valleys, peaceful lakes, and beautiful gardens. It offers unforgettable experiences such as Shikara rides, snow activities, and mountain sightseeing.</p>
+                <dl>
+                    <dt>Price</dt>
+                    <dd>9999</dd>
+                    <dt>Date</dt>
+                    <dd>10th December 2026</dd>
+                    <dt>Duration</dt>
+                    <dd>3 Days</dd>
+                </dl>
+                <button class="btn">Book Now</button>
+                
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-head">
+                <img src="https://www.trawell.in/admin/images/upload/242260574Araku_Duduma.jpg">
+                <h2>Araku</h2>
+
+            </div>
+            <div class="card-content">
+                <p>Araku Valley is a beautiful hill station in Andhra Pradesh, famous for its green valleys, coffee plantations, waterfalls, and pleasant climate. It is a perfect destination for nature lovers and adventure enthusiasts. Visitors can enjoy scenic train journeys, explore Borra Caves, and experience the local tribal culture.</p>
+                <dl>
+                    <dt>Price</dt>
+                    <dd>9999</dd>
+                    <dt>Date</dt>
+                    <dd>10th December 2026</dd>
+                    <dt>Duration</dt>
+                    <dd>3 Days</dd>
+                </dl>
+                <button class="btn">Book Now</button>
+                
+            </div>
+        </div>
+
+            
+            
+            
+           
+            
+
+           
+        
+    </div>
+    
+</body>
+</html>

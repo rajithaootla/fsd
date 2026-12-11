@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .fb{
+            width: 400px;
+            margin-left: 1000px;
+            margin-top: 20px;
+           
+        }
+        form{
+            width: 500px;
+        }
+        input{
+            width:360px;
+            border-radius: 10px;
+            border: 1px solid black;
+            padding: 10px;
+            margin-top: 10px;
+
+        }
+        .btn-login{
+            width: 380px;
+            color: white;
+            background-color: #0064e0;
+            margin-top: 15px;
+            border-radius: 20px;
+            padding: 10px;
+            border: none;
+        }
+        .btn-fg{
+            width: 360px;
+            color: black;
+            background-color: white;
+            border: none;
+            padding: 10px;
+            border-radius:15px;
+            margin-top: 10px;
+        }
+        .btn-new{
+            width: 380px;
+            border: none;
+            color: #0064e0;
+            padding: 8px;
+            border-radius: 15px;
+            border:1px solid #0064e0;
+            background-color: transparent;
+            margin-top: 20px;
+        }
+        .im{
+            margin-left: 100px;
+            padding: 5px;
+            
+        }
+        h3{
+            margin-left: 80px;
+            margin-top: 5px;
+        }
+        .fbimg{
+            height: 10px;
+            width: 55%;
+    
+        }
+        
+        
+
+    </style>
+</head>
+<body>
+    <div>
+        <div class="fbimg">
+            <img src="fb.jpeg" height="700" width="900" >
+
+        </div>
+        <div class="fb">
+            <div class="im">
+            <img src="data:image/webp;base64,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" width="90" height="90">
+            </div>
+            <h3>Log in to Facebook</h3>
+
+
+            <form action="">
+                <input type="text" name="" placeholder="Email address or mobile number"><br>
+
+                <input type="password" name="" id="" placeholder="password"><br>
+                <button type="submit" class="btn-login">Log in</button><br>
+                <button type="button" class="btn-fg">Forgotten password?</button><br>
+                <button type="button" class="btn-new" >Create new account</button>
+
+            </form>
+
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center">Registration Form</h1>
+    
+    <form>
+        <center>
+        <label for="uname">Username <font color="red">*</font></label>
+        <input type="text" id="uname" placeholder="enter Username" pattern="[a-zA-Z]{3,15}" title="minimum 3 and maximum 15 only alphabets" required>
+        <br><br>
+        <label for="">Mobile Number</label>
+        <input type="text" name="" id="" pattern="[0-9]{10}" required>
+        <br><br>
+        <label for="">Password</label>
+        <input type="text" name="" id="">
+        <br><br>
+        <label for="">Email</label>
+        <input type="email" name="" id="">
+        <br><br>
+        <label for="">Date of Birth</label>
+        <input type="date" name="" id="">
+        <br><br>
+        <label for="">date time</label>
+        <input type="datetime-local">
+        <br><br>
+        <label for="">Upload Resume</label>
+        <input type="file" name="" id="">
+        <br><br>
+        <label for="">Gender</label>
+        <input type="radio" name="gen" id="">Female
+        <input type="radio" name="gen" id="">Male
+        <input type="radio" name="gen" id="">Prefer Not to Say
+        <br><br>
+        <label for="">Languages Known</label>
+        <input type="checkbox">C
+        <input type="checkbox">Python
+        <input type="checkbox">Java
+        <input type="checkbox">JavaScript
+        <br><br>
+        <label for="">Address</label>
+        <textarea name="" id="" cols="30" rows="5"></textarea>
+        <br><br>
+        <label for="">City</label>
+        <select name="" id="">
+            <option value="Hyd">Hyderabad</option>
+            <option value="Srd">Sangareddy</option>
+            <option value="Mdk">Medak</option>
+            <option value="wgl">Warangal</option>
+        </select>
+        <br><br>
+        <label for="">College</label>
+        <input list="college">
+        <datalist id="college">
+            <option value="gnits">GNITS college </option>
+            <option valur="cbit">CBIT college</option>
+            <option value="vnrvjit">VNRVJIT college</option>
+            <option value="mgit">MGIT college</option>
+            <option value="malla reddy">MALLA REDDY college</option>
+        </datalist>
+        <br><br>
+        
+    </form>
+    <input type="submit" value="Registration">
+    <input type="reset" value="cancel">
+</center>
+    
+</body>
+</html>

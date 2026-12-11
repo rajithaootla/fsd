@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        nav{
+            background-color: bisque;
+            padding: 20px;
+
+        }
+        nav>div>a{
+            text-decoration: none;
+            color: white;
+            margin-left: 20px;
+            font-weight: 900;
+        }
+        .subnav{
+            margin-left: 300px;
+        }
+        a:link{
+            color: red;
+        }
+        a:visited{
+            color: green;
+
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+        a:active{
+            color: blue;
+        }
+        h1{
+            background-color: gray;
+            width: 400px;
+            
+        }
+        h1:hover{
+            color:red;
+        }
+        table,td,th{
+            border: 1px solid black;
+            border-collapse: collapse;
+           
+        }
+        tr:nth-child(even){
+            background-color: lightgreen;
+        }
+        input{
+            border: none;
+            border-bottom: 1px solid black;
+        }
+        input:focus{
+            border: none;
+            outline: none;
+            border-bottom: 1px solid black;
+        }
+        p::first-line{
+            color: brown;
+        }
+        p::first-letter{
+            color:green;
+            font-size: 30px;
+        }
+        h1::before{
+            content: "#";
+        }
+        h2::after{
+            content: '.';
+        }
+        h3::after{
+            content: "@";
+        }
+        .pseu{
+            
+            color: blue;
+            border:20px;
+            text-transform: uppercase;
+
+        }
+        body::selection{
+            color: white;
+            background-color: purple;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <nav>
+        <h1>Dr Reddy's Foundation</h1>
+        <h2>About US</h2>
+        <h3>Hyderbad</h3>
+        <img src="" alt="">
+        <div class="subnav">
+        <a href="https://www.instagram.com/?utm_source=chatgpt.com">Home</a>
+        <a href="https://www.youtube.com/?utm_source=chatgpt.com">About</a>
+        <a href="https://www.linkedin.com/?utm_source=chatgpt.com">Services</a>
+        <a href="https://www.linkedin.com/?utm_source=chatgpt.com">Gallery</a>
+        <a href="https://www.whatsapp.com/?utm_source=chatgpt.com">Contact</a>
+             
+        </div>
+        
+    </nav>
+    <label for="">Username: </label>
+    <input type="text" name><br>
+    <label for="">Password: </label>
+    <input type="password" name="" id=""><br><br>
+    <p>Social media plays an important role in our daily lives. 
+    It helps people connect with friends and family, share photos and videos, 
+    communicate with others, and stay updated with the latest news. 
+    Popular social media platforms include Instagram, Facebook, YouTube, LinkedIn, WhatsApp, and Pinterest. 
+    These platforms are also useful for learning new skills, finding job opportunities, promoting businesses, and sharing information. Social media makes communication faster and easier, allowing people to connect with others around the world.</p>
+    <div class="pseu">
+    <label for=""> Student name</label>
+
+    <input type="text" id="" placeholder="Display name"><br><br>
+    </div>
+    
+   
+    
+    <table  border="2" cellpadding="20" cellspacing="5">
+            <tr>
+                <th>Sl</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>College</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Rajitha</td>
+                <td>Fsd</td>
+                <td>GNITS</td>
+            </tr>
+           
+            <tr>
+                <td>2</td>
+                <td>Teja</td>
+                <td>Ml</td>
+                <td>MGIT</td>
+            </tr>
+            
+            <tr>
+                <td>3</td>
+                <td>Riyanshi</td>
+                <td>AI</td>
+                <td>CBIT</td>
+            </tr>
+            
+            <tr>
+                <td>4</td>
+                <td>Shreeyansh</td>
+                <td>CN</td>
+                <td>CMr</td>
+            </tr>
+            
+            <tr>
+                <td>5</td>
+                <td>honey</td>
+                <td>CC</td>
+                <td>GNITS</td>
+            </tr>
+            
+            <tr>
+                <td>6</td>
+                <td>Uttej</td>
+                <td>Python</td>
+                <td>CVR</td>
+            </tr>
+        </table>
+
+    
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+    
+        font-family: Arial;
+        }
+        
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: white;
+            padding: 20px;
+        }
+        .navlinks a{
+            text-decoration: none;
+            margin-left: 15px;
+            color: black;
+            font-size: 20px;
+           
+        }
+        h2{
+            color: #159A83;
+        }
+        .book>a{
+            text-decoration: none;
+            color: white;
+            background-color: #159A83;
+            border-radius: 5px;
+            padding: 10px;
+
+        }
+        .tours-trip{
+            text-align: center;
+            background-color:#f5f8f7;
+            padding: 30px;
+        }
+        .places{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+        .tour{
+            width: 300px;
+            text-align: left;
+            border-radius: 10px;
+            background-color: white;
+            overflow: hidden;
+           
+        }
+        .tour>img{
+            width: 100%;
+            height: 200px;
+        }
+        .tour-info{
+            padding: 20px;
+        }
+        .tour-info>h3{
+            margin-bottom: 15px;
+        }
+        .tour-info>p{
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
+        .price{
+            color: #159A83;
+        }
+        .tour-btn{
+            text-decoration: none;
+            border-radius: 5px;
+            color: white;
+            background-color: #159A83;
+            padding: 10px;
+            display: inline-block;
+          
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <h2>WanderWay</h2>
+        </div>
+        <div class="navlinks">
+            <a href="index.html">Home</a>
+            <a href="tours.html">Tours</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="book">
+            <a href="tours.html">Book Now</a>
+        </div>
+    </nav>
+    <section class="tours-trip">
+        <h2>Explore Our Tour Packages</h2>
+        <p>Choose your favourite destination and enjoy your journey.</p>
+        <div class="places">
+            <div class="tour">
+                <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=600">
+                <div class="tour-info">
+                    <h3>Kashmir Paradise Tour</h3>
+                    <p>Explore beautiful valleys, lakes and mountains.</p>
+                    <p><i class="fa-solid fa-calendar-days"></i>&nbsp;15 Jan - 20 Jan 2027</p>
+                    <p><i class="fa-regular fa-alarm-clock"></i>&nbsp;6 Days / 5 Nights</p>
+                    <hr>
+                    <h3 class="price">₹12,999 / Person</h3>
+                    <a href="contact.html" class="tour-btn">Book Now</a>
+                </div>
+            </div>
+            <div class="tour">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600">
+                <div class="tour-info">
+                    <h3>Goa Beach Tour</h3>
+                    <p>Enjoy beaches, water sports and nightlife.</p>
+                    <p><i class="fa-solid fa-calendar-days"></i>&nbsp;20 Jan - 23 Jan 2027</p>
+                    <p><i class="fa-regular fa-alarm-clock"></i>&nbsp;3 Days / 2 Nights</p>
+                    <hr>
+                   <h3 class="price">₹6,999 / Person</h3>
+                    <a href="contact.html" class="tour-btn">Book Now</a>
+
+                </div>
+            </div>
+            <div class="tour">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600">
+                <div class="tour-info">
+                    <h3>Manali Adventure</h3>
+                    <p>Experience snowfall and mountain adventures.</p>
+                    <p><i class="fa-solid fa-calendar-days"></i>&nbsp; 25 Jan - 30 Jan 2027</p>
+                    <p><i class="fa-regular fa-alarm-clock"></i>&nbsp;5 Days / 4 Nights</p>
+                    <hr>
+                    <h3 class="price">₹9,999 / Person</h3>
+                    <a href="contact.html" class="tour-btn">Book Now</a>
+                   
+
+                </div>
+
+            </div>
+            <div class="tour">
+                <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600">
+                <div class="tour-info">
+                    <h3>Kerala Nature Tour</h3>
+                    <p>Enjoy green landscapes and peaceful backwaters.</p>
+                    <p><i class="fa-solid fa-calendar-days"></i>&nbsp;05 Feb - 09 Feb 2027</p>
+                    <p><i class="fa-regular fa-alarm-clock"></i>&nbsp;4 Days / 3 Nights</p>
+                    <hr>
+                    <h3 class="price">₹8,499 / Person</h3>
+                    <a href="contact.html" class="tour-btn">Book Now</a>
+
+                </div>
+
+            </div>
+            <div class="tour">
+                <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=600">
+                <div class="tour-info">
+                    <h3>Maldives Holiday</h3>
+                    <p>Experience luxury beaches and beautiful resorts.</p>
+                    <p><i class="fa-solid fa-calendar-days"></i>&nbsp;10 Feb - 14 Feb 2027</p>
+                    <p><i class="fa-regular fa-alarm-clock"></i>&nbsp;5 Days / 4 Nights</p>
+                    <hr>
+                    <h3 class="price">₹24,999 / Person</h3>
+                    <a href="contact.html" class="tour-btn">Book Now</a>
+                </div>
+            </div>
+            <div class="tour">
+                <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600">
+                <div class="tour-info">
+                    <h3>Jaipur Heritage Tour</h3>
+                    <p>Discover royal palaces, forts and culture.</p>
+                    <p><i class="fa-solid fa-calendar-days"></i>&nbsp;15 Feb - 18 Feb 2027</p>
+                    <p><i class="fa-regular fa-alarm-clock"></i>&nbsp;4 Days / 3 Nights</p>
+                    <hr>
+                    <h3 class="price">₹7,999 / Person</h3>
+                    <a href="contact.html" class="tour-btn">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    
+</body>
+</html>
